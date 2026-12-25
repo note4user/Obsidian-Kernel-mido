@@ -1,0 +1,6 @@
+id=obsidian_extreme_battery
+name=Extreme Battery Saver
+version=v1.0
+versionCode=1
+author=Obsidian
+description=Activates only while Android Battery Saver is ON. Caps CPU to 1.69 GHz, GPU max to 650 MHz, and enables faster Doze deep sleep. Restores defaults when Battery Saver turns OFF.
